@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>pkgowkielewicz – Sprzątanie klatek</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4fdf9;
+      color: #333;
+    }
+    header {
+      background: #007f5f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+    .hero {
+      background: #e7f8f0;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2.2em;
+      color: #007f5f;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .section h3 {
+      color: #007f5f;
+      margin-bottom: 10px;
+    }
+    .features {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .feature {
+      flex: 1 1 250px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .contact {
+      background: #d0f0e1;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .contact a {
+      color: #007f5f;
+      font-weight: bold;
+      text-decoration: none;
+      font-size: 1.2em;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>pkgowkielewicz</h1>
+    <p>Sprzątanie klatek schodowych – Pomorskie</p>
+  </header>  <section class="hero">
+    <h2>Czystość, która robi różnicę</h2>
+    <p>Profesjonalne i terminowe sprzątanie klatek schodowych w blokach na terenie województwa pomorskiego</p>
+  </section>  <section class="section">
+    <h3>O nas</h3>
+    <p>Jesteśmy firmą sprzątającą, która specjalizuje się w utrzymaniu czystości w klatkach schodowych budynków wielorodzinnych. Nasz zespół dba o szczegóły, punktualność i solidność.</p>
+  </section>  <section class="section">
+    <h3>Dlaczego warto nas wybrać?</h3>
+    <div class="features">
+      <div class="feature">
+        <strong>✔ Doświadczenie</strong>
+        <p>Sprzątamy codziennie dziesiątki klatek – wiemy, co robimy.</p>
+      </div>
+      <div class="feature">
+        <strong>✔ Pomorskie</strong>
+        <p>Obsługujemy całe województwo pomorskie – jesteśmy blisko Ciebie.</p>
+      </div>
+      <div class="feature">
+        <strong>✔ Ekologiczne środki</strong>
+        <p>Używamy bezpiecznych i skutecznych środków czystości.</p>
+      </div>
+    </div>
+  </section>  <section class="contact">
+    <h3>Skontaktuj się z nami</h3>
+    <p>Wyślij zapytanie na adres:</p>
+    <p><a href="mailto:pkgowkielewicz@gmail.com">pkgowkielewicz@gmail.com</a></p>
+  </section>  <footer>
+    &copy; 2025 pkgowkielewicz. Wszelkie prawa zastrzeżone.
+  </footer>
+</body>
+</html>
